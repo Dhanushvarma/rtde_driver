@@ -1,5 +1,12 @@
 # rtde_driver
 
+> **CALL-M line.** This fork's default branch `callm` is the version CALL-M (a UR5e on a TriOrb base, run by
+> the mc_rtc controller CallmWbc) uses; `main` mirrors isri-aist's `main`. The commits each NUC image was built from
+> are tagged `callm-nuc-<date>`. On top of isri-aist, `callm` adds the UR's modes and program state for the controller,
+> a re-sent program after a stop with the arm held until the controller catches up, no commands while the program
+> is paused, and the Robotiq 2F-85 through the URCap socket with state values for a history. Build it against
+> unified_robot_interface's `callm`.
+
 A `robot_interface` driver plugin for Universal Robots controllers via the
 [Universal Robots Client Library](https://github.com/UniversalRobots/Universal_Robots_Client_Library).
 
